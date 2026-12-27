@@ -1,0 +1,698 @@
+/* ====================================== */
+/* GENERAL DESIGN */
+/* ====================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ====================================== */
+/* HEADER START */
+/* ====================================== */
+
+header {
+    background-color: #00205b;
+    color: white;
+    padding: 20px 8%;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d6b56d;
+}
+
+/* HEADER END */
+
+
+/* ====================================== */
+/* HERO SECTION */
+/* ====================================== */
+
+/* ORIGINAL ABOUT US HERO IMAGE */
+
+.hero {
+    min-height: 420px;
+
+    background:
+        linear-gradient(
+            rgba(0, 32, 91, 0.65),
+            rgba(0, 32, 91, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    background-color: #00205b;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+/* HOME HERO IMAGE */
+
+.home-hero {
+    min-height: 550px;
+}
+
+/* SERVICES HERO IMAGE */
+
+.services-hero {
+    background:
+        linear-gradient(
+            rgba(0,32,91,0.65),
+            rgba(0,32,91,0.65)
+        ),
+        url("https://upload.wikimedia.org/wikipedia/commons/9/93/Malaysia_Airlines_Business_Class.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-color: #00205b;
+}
+
+/* TRAVEL GUIDE HERO IMAGE */
+
+.travel-hero {
+    background:
+        linear-gradient(
+            rgba(0,32,91,0.65),
+            rgba(0,32,91,0.65)
+        ),
+        url("https://upload.wikimedia.org/wikipedia/commons/a/a3/Check-In_KLIA.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-color: #00205b;
+}
+
+/* CONTACT US HERO IMAGE */
+
+.contact-hero {
+    background:
+        linear-gradient(
+            rgba(0,32,91,0.65),
+            rgba(0,32,91,0.65)
+        ),
+        url("https://upload.wikimedia.org/wikipedia/commons/9/9a/A_Malaysia_Airlines_Boeing_737.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-color: #00205b;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.gold-line {
+    width: 70px;
+    height: 4px;
+    background-color: #b99a5b;
+    margin: 20px auto;
+}
+
+
+/* ====================================== */
+/* GENERAL SECTION */
+/* ====================================== */
+
+.section {
+    padding: 65px 10%;
+}
+
+.white-section {
+    background-color: white;
+}
+
+.section-title {
+    text-align: center;
+    color: #00205b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    color: #666;
+}
+
+
+/* ====================================== */
+/* BUTTON DESIGN */
+/* ====================================== */
+
+.btn {
+    display: inline-block;
+    background-color: #00205b;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #153b78;
+}
+
+.gold-btn {
+    background-color: #b99a5b;
+}
+
+.gold-btn:hover {
+    background-color: #94753c;
+}
+
+
+/* ====================================== */
+/* CARD DESIGN */
+/* ====================================== */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border-bottom: 4px solid #b99a5b;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    background-color: #eaf0f7;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card h3 {
+    color: #00205b;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* ====================================== */
+/* TWO COLUMN DESIGN */
+/* ====================================== */
+
+.split-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.split-image,
+.split-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.split-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.split-text h2 {
+    color: #00205b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.split-text p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+/* ====================================== */
+/* BOOKING FORM */
+/* ====================================== */
+
+.booking-box {
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.booking-box h2 {
+    color: #00205b;
+    margin-bottom: 25px;
+}
+
+.booking-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    align-items: end;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #00205b;
+    margin-bottom: 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+
+/* ====================================== */
+/* ORIGINAL ABOUT US DESIGN START */
+/* ====================================== */
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-text h2 {
+    color: #00205b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 280px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    height: auto;
+}
+
+/* HISTORY */
+
+.history-section {
+    background-color: white;
+}
+
+.history-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.history-card {
+    background-color: #f5f7fa;
+    padding: 30px 25px;
+    border-radius: 10px;
+    border-bottom: 4px solid #b99a5b;
+    text-align: center;
+}
+
+.history-card h3 {
+    color: #00205b;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+/* MISSION AND VISION */
+
+.mission-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.mission-card {
+    background-color: #00205b;
+    color: white;
+    padding: 35px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.mission-card h3 {
+    color: #d6b56d;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* OUR VALUES */
+
+.values-section {
+    background-color: white;
+}
+
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.value-card {
+    padding: 25px;
+    background-color: #f5f7fa;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.value-card h3 {
+    color: #00205b;
+    margin-bottom: 10px;
+}
+
+/* OUR COMMITMENT */
+
+.commitment-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.commitment-image,
+.commitment-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.commitment-image img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.commitment-text h2 {
+    color: #00205b;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* ORIGINAL ABOUT US DESIGN END */
+
+
+/* ====================================== */
+/* TRAVEL GUIDE DESIGN */
+/* ====================================== */
+
+.guide-menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 25px;
+}
+
+.guide-menu a {
+    color: #00205b;
+    background-color: #f5f7fa;
+    text-decoration: none;
+    padding: 12px 18px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.guide-menu a:hover {
+    background-color: #00205b;
+    color: white;
+}
+
+.guide-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.guide-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.guide-list li::before {
+    content: "✓";
+    color: #b99a5b;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.notice {
+    background-color: #fff5df;
+    border-left: 4px solid #b99a5b;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* FAQ */
+
+details {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: white;
+    margin-bottom: 15px;
+}
+
+summary {
+    font-weight: bold;
+    color: #00205b;
+    cursor: pointer;
+}
+
+details p {
+    margin-top: 15px;
+    color: #666;
+}
+
+
+/* ====================================== */
+/* CONTACT US DESIGN */
+/* ====================================== */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.contact-info,
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #00205b;
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    color: #00205b;
+    margin-top: 20px;
+}
+
+.contact-info img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+
+/* ====================================== */
+/* FOOTER START */
+/* ====================================== */
+
+footer {
+    background-color: #00205b;
+    color: white;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.footer-line {
+    width: 60px;
+    height: 3px;
+    background-color: #b99a5b;
+    margin: 15px auto;
+}
+
+footer a {
+    color: white;
+}
+
+footer details {
+    background-color: transparent;
+    border: none;
+    margin-top: 15px;
+}
+
+footer summary,
+footer details p {
+    color: white;
+}
+
+/* FOOTER END */
+
+
+/* ====================================== */
+/* RESPONSIVE DESIGN */
+/* ====================================== */
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .history-container,
+    .mission-container,
+    .values-container,
+    .card-container,
+    .booking-form,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 7%;
+    }
+
+    .about-image,
+    .about-text,
+    .commitment-image,
+    .commitment-text,
+    .split-image,
+    .split-text {
+        flex-basis: 100%;
+        min-width: 0;
+    }
+
+}

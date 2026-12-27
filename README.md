@@ -37,6 +37,25 @@ This is an unofficial student project. Flight search and contact forms are demon
 
 ## References
 
-- [Malaysia Airlines](https://www.malaysiaairlines.com/)
-- [Unsplash](https://unsplash.com/)
-- [Wikimedia Commons](https://commons.wikimedia.org/) — individual photograph credits are included in the website footer.
+1. Malaysia Airlines. (n.d.). Official Website.
+   https://www.malaysiaairlines.com/
+
+2. Malaysia Airlines. (n.d.). About Us.
+   https://www.malaysiaairlines.com/my/en/about-us.html
+
+3. Malaysia Airlines. (n.d.). Business Class.
+   https://www.malaysiaairlines.com/my/en/plan-trip/cabin-classes/business-class.html
+
+4. Malaysia Airlines. (n.d.). Check-in Guide.
+   https://www.malaysiaairlines.com/my/en/travel-info/check-in.html
+
+5. Malaysia Airlines. (n.d.). Checked Baggage.
+   https://www.malaysiaairlines.com/my/en/travel-info/baggage/checked-baggage.html
+
+6. Malaysia Airlines. (n.d.). Contact Details.
+   https://www.malaysiaairlines.com/my/en/askmh/contact-details.html
+
+## Image Credits
+
+Image sources, photographer credits and applicable
+licenses are provided in the website footer.
